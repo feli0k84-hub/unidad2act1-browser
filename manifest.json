@@ -5,7 +5,7 @@
   "theme_color": "#0a0a0a",
   "background_color": "#0a0a0a",
   "display": "browser",
-  "orientation": "portrait",
+  "orientation": "any",
   "scope": "./",
   "id": "./",
   "start_url": "./",
