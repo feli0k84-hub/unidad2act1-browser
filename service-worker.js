@@ -1,8 +1,8 @@
 // El prefijo incluye el modo display de esta versión (browser, minimal-ui, standalone, fullscreen).
 // Así, si las 4 versiones están en el mismo dominio, ninguna borra el caché de las otras.
 const PREFIJO = "BalonOro-browser-";
-const CACHE_NAME = PREFIJO + "v2";
-const RUNTIME_CACHE = PREFIJO + "runtime-v2";
+const CACHE_NAME = PREFIJO + "v3";
+const RUNTIME_CACHE = PREFIJO + "runtime-v3";
 
 // Recursos que estarán disponibles sin conexión a internet
 // (si falta alguno, la instalación del service worker falla)
